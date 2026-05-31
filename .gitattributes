@@ -1,0 +1,7 @@
+# Exclui pastas de plataformas geradas pelo Flutter das estatísticas do GitHub
+ios/**      linguist-vendored
+macos/**    linguist-vendored
+windows/**  linguist-vendored
+linux/**    linguist-vendored
+web/**      linguist-vendored
+android/**  linguist-vendored
