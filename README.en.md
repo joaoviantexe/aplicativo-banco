@@ -4,8 +4,6 @@
 
 A mobile banking application featuring authentication, balance transfers, real-time currency exchange rates, and transaction history, built with Flutter and Firebase.
 
-
-
 # ▶️ Getting Started
 
 APKs in [releases](https://github.com/joaoviantexe/aplicativo-banco/releases)
