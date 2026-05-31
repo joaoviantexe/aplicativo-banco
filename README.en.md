@@ -29,7 +29,7 @@ To manually generate an optimized release APK:
 # 📋 Activity Details
 
 - Date: 05/31/2026
-- Subject: High Performance Code
+- Subject: Mobile Coding Programing
 - Major: Computer Science
 - Students: [João Carlos Viana Teixeira](https://github.com/joaoviantexe) · Victor Santiago dos Santos Abreu
 - Professor: Maurício Aldenor Souza dos Santos
