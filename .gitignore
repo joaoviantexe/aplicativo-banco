@@ -1,5 +1,6 @@
 # Variáveis de ambiente e segredos
 .env
+lib/firebase_options.dart
 
 # Pasta de anotações pessoais
 /anotações/

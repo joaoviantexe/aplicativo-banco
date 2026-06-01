@@ -10,15 +10,17 @@ APKs in [releases](https://github.com/joaoviantexe/aplicativo-banco/releases)
 
 ---
 
-Make sure you have [git](https://git-scm.com/install/) and the [Flutter SDK](https://docs.flutter.dev/get-started/install) installed on your machine. Clone the repository using the following command in your terminal:  
-`git clone https://github.com/joaoviantexe/aerowallet.git`
+Make sure you have [git](https://git-scm.com/install/), the [Flutter SDK](https://docs.flutter.dev/get-started/install), and the [Firebase CLI](https://firebase.google.com/docs/cli) installed on your machine. Clone the repository using the following command in your terminal:  
+`git clone https://github.com/joaoviantexe/aplicativo-banco.git`
 
 Before running, rename `.env.example` to `.env` and fill in your HGBrasil API key.
+Once inside the project's root folder, you will need to configure Firebase by running the following command:  
+`flutterfire configure`
 
-Navigate to the project folder and install the dependencies:  
+Then, use the following command to install the project dependencies:  
 `flutter pub get`
 
-Then run the app on a connected device or emulator:  
+And run the app on a connected device or emulator:  
 `flutter run`
 
 To manually generate an optimized release APK:  
@@ -27,8 +29,8 @@ To manually generate an optimized release APK:
 # 📋 Activity Details
 
 - Date: 05/31/2026
-- Subject: Mobile Coding Programing
+- Subject: Mobile Coding Programming
 - Major: Computer Science
-- Students: [João Carlos Viana Teixeira](https://github.com/joaoviantexe) · Victor Santiago dos Santos Abreu
+- Students: [João Carlos Viana Teixeira](https://github.com/joaoviantexe)
 - Professor: Maurício Aldenor Souza dos Santos
 - Institution: Universidade da Amazônia (UNAMA)

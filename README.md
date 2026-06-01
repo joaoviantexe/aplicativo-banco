@@ -14,8 +14,10 @@ Ao se ter o [git](https://git-scm.com/install/) e o [Flutter SDK](https://docs.f
 `git clone https://github.com/joaoviantexe/aplicativo-banco.git`
 
 Antes de inicializar, renomeie o arquivo `.env.example` para `.env` e preencha a sua chave de API da HGBrasil.
+Ao estar localizada na pasta raiz do projeto, você precisará configurar o Firebase executando o comando abaixo:  
+`flutterfire configure`
 
-Ao estar localizado na pasta corretamente, utilizar o seguinte comando para instalar as dependências do projeto:  
+Depois utilizar o seguinte comando para instalar as dependências do projeto:  
 `flutter pub get`
 
 E então para inicializar em um dispositivo conectado ou emulador:  
